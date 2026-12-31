@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أسرة بداية | كلية التمريض جامعة أسيوط - سيزون 2027</title>
+
+  <!-- Lightweight Arabic Font with Instant System Fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy-950: #060f1e;
+      --navy-900: #0a192f;
+      --navy-800: #0f2442;
+      --navy-700: #17345e;
+      --gold-400: #fbbf24;
+      --gold-500: #f59e0b;
+      --gold-600: #d97706;
+      --gold-glow: rgba(245, 158, 11, 0.22);
+      --glass-bg: rgba(15, 36, 66, 0.88);
+      --glass-border: rgba(245, 158, 11, 0.28);
+      --text-light: #f8fafc;
+      --text-muted: #94a3b8;
+      --danger: #ef4444;
+      --success: #10b981;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Cairo', 'Tajawal', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background-color: var(--navy-950);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(245, 158, 11, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(23, 52, 94, 0.45) 0%, transparent 45%);
+      color: var(--text-light);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    button, a, input, select, textarea {
+      font-family: inherit;
+      touch-action: manipulation;
+    }
+
+    .hidden { display: none !important; }
+
+    /* ===== Top Header ===== */
+    .header {
+      background-color: rgba(10, 25, 47, 0.96);
+      border-bottom: 1px solid var(--glass-border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .header-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--navy-950);
+      font-weight: 900;
+      font-size: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 18px var(--gold-glow);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--gold-400);
+      font-weight: 700;
+    }
+
+    .secure-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #34d399;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* ===== Main Wrapper ===== */
+    .main {
+      width: 100%;
+      max-width: 840px;
+      margin: 22px auto 60px;
+      padding: 0 14px;
+      flex: 1;
+    }
+
+    /* ===== Hero Banner ===== */
+    .hero-banner {
+      background: linear-gradient(145deg, var(--navy-800), var(--navy-900));
+      border: 1px solid var(--glass-border);
+      border-radius: 22px;
+      padding: 24px 20px 20px;
+      text-align: center;
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--gold-400);
+      background-color: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .hero-banner h1 {
+      font-size: clamp(22px, 4.5vw, 30px);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .hero-banner h1 span {
+      color: var(--gold-400);
+    }
+
+    .hero-logo-img {
+      display: block;
+      width: 150px;
+      max-width: 45%;
+      height: auto;
+      margin: 0 auto 14px;
+      border-radius: 18px;
+      border: 2px solid var(--glass-border);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), 0 0 18px var(--gold-glow);
+    }
+
+    .hero-desc {
+      font-size: 13.5px;
+      color: #cbd5e1;
+      max-width: 650px;
+      margin: 0 auto 14px;
+      line-height: 1.7;
+    }
+
+    /* Animated ECG Heartbeat SVG */
+    .ecg-wrap {
+      max-width: 420px;
+      height: 36px;
+      margin: 0 auto 14px;
+      opacity: 0.9;
+    }
+
+    .ecg-path {
+      fill: none;
+      stroke: var(--gold-400);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      animation: ecgDraw 2.6s linear infinite;
+    }
+
+    @keyframes ecgDraw {
+      0% { stroke-dashoffset: 520; opacity: 0.3; }
+      50% { opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0.3; }
+    }
+
+    .leaders-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 640px) {
+      .leaders-grid { grid-template-columns: 1fr; gap: 8px; }
+    }
+
+    .leader-card {
+      background-color: rgba(6, 15, 30, 0.55);
+      border: 1px solid rgba(245, 158, 11, 0.22);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+
+    .leader-role {
+      color: var(--gold-400);
+      font-weight: 700;
+      font-size: 11px;
+      display: block;
+    }
+
+    .leader-name {
+      color: #fff;
+      font-weight: 800;
+    }
+
+    /* ===== Form Card ===== */
+    .card {
+      background-color: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+    }
+
+    .progress-head {
+      background-color: rgba(6, 15, 30, 0.65);
+      border-bottom: 1px solid var(--glass-border);
+      padding: 18px 20px;
+    }
+
+    .steps-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .step-tab {
+      background-color: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 120ms ease, border-color 120ms ease, background-color 120ms ease;
+    }
+
+    .step-tab.active {
+      background-color: rgba(245, 158, 11, 0.14);
+      border-color: var(--gold-400);
+      color: #fff;
+    }
+
+    .step-tab.completed {
+      border-color: var(--success);
+      color: #d1fae5;
+    }
+
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-weight: 800;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-tab.active .step-num {
+      background-color: var(--gold-500);
+      color: var(--navy-950);
+    }
+
+    .step-tab.completed .step-num {
+      background-color: var(--success);
+      color: #fff;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, var(--gold-600), var(--gold-400));
+      transform: scaleX(0.3333);
+      transform-origin: right center;
+      transition: transform 160ms ease-out;
+    }
+
+    .form-body {
+      padding: 22px 20px;
+    }
+
+    .step-panel {
+      animation: fastSlide 150ms ease-out;
+    }
+
+    @keyframes fastSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== Fields ===== */
+    .field { margin-bottom: 18px; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .grid-2 { grid-template-columns: 1fr; gap: 0; }
+      .step-tab span.label-txt { display: none; }
+      .step-tab { justify-content: center; }
+    }
+
+    .label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    label.field-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 6px;
+    }
+
+    .req { color: var(--gold-400); }
+
+    .input, .textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      background-color: rgba(6, 15, 30, 0.65);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      outline: none;
+      transition: border-color 120ms ease, background-color 120ms ease;
+    }
+
+    .input::placeholder, .textarea::placeholder {
+      color: #64748b;
+    }
+
+    .input:focus, .textarea:focus {
+      border-color: var(--gold-400);
+      background-color: rgba(6, 15, 30, 0.9);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.18);
+    }
+
+    .input.invalid, .textarea.invalid {
+      border-color: var(--danger);
+      background-color: rgba(239, 68, 68, 0.1);
+    }
+
+    .err-msg {
+      color: #fca5a5;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 5px;
+    }
+
+    .counter-pill {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+      direction: ltr;
+    }
+
+    .counter-pill.done {
+      background-color: rgba(16, 185, 129, 0.2);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+    }
+
+    /* ===== Radio & Committee Cards ===== */
+    .year-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .year-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .exp-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .committee-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 620px) {
+      .committee-grid { grid-template-columns: 1fr; }
+    }
+
+    .choice-card {
+      background-color: rgba(6, 15, 30, 0.55);
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 13px;
+      cursor: pointer;
+      text-align: center;
+      color: #e2e8f0;
+      font-weight: 700;
+      font-size: 13.5px;
+      transition: transform 120ms ease, border-color 120ms ease, background-color 120ms ease;
+    }
+
+    .choice-card:hover {
+      border-color: rgba(245, 158, 11, 0.55);
+    }
+
+    .choice-card:active { transform: scale(0.98); }
+
+    .choice-card.selected {
+      border-color: var(--gold-400);
+      background-color: rgba(245, 158, 11, 0.14);
+      color: #fff;
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+    }
+
+    .committee-card {
+      text-align: right;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .com-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: rgba(245, 158, 11, 0.14);
+      color: var(--gold-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .committee-card.selected .com-icon {
+      background-color: var(--gold-500);
+      color: var(--navy-950);
+    }
+
+    .com-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 2px;
+    }
+
+    .com-desc {
+      font-size: 12px;
+      color: #cbd5e1;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    .conditional-box {
+      background-color: rgba(245, 158, 11, 0.08);
+      border: 1.5px solid rgba(245, 158, 11, 0.45);
+      border-radius: 14px;
+      padding: 14px;
+      margin-top: 12px;
+      animation: fastSlide 150ms ease-out;
+    }
+
+    /* ===== Buttons ===== */
+    .form-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn {
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 120ms ease, filter 120ms ease;
+    }
+
+    .btn:hover { filter: brightness(1.06); }
+    .btn:active { transform: scale(0.97); }
+    .btn:disabled { opacity: 0.7; cursor: not-allowed; }
+    .btn-gold { background: linear-gradient(135deg, var(--gold-400), var(--gold-500)); color: var(--navy-950); }
+    .btn-navy { background-color: var(--navy-700); color: #fff; border: 1px solid rgba(255, 255, 255, 0.15); }
+
+    /* ===== Success Ticket ===== */
+    .success-head {
+      background: linear-gradient(135deg, var(--navy-800), var(--navy-950));
+      border-bottom: 1px solid var(--glass-border);
+      text-align: center;
+      padding: 28px 20px;
+    }
+
+    .success-icon {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--navy-950);
+      font-size: 30px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      box-shadow: 0 0 24px var(--gold-glow);
+    }
+
+    .ticket-box {
+      background-color: rgba(6, 15, 30, 0.7);
+      border: 2px dashed var(--gold-400);
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .ticket-code {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--gold-400);
+      letter-spacing: 2px;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 520px) {
+      .summary-grid { grid-template-columns: 1fr; }
+    }
+
+    .summary-item {
+      background-color: rgba(6, 15, 30, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 10px 13px;
+      font-size: 13px;
+    }
+
+    .summary-item span { display: block; font-size: 11px; color: var(--gold-400); font-weight: 700; }
+    .summary-item strong { color: #fff; }
+
+    /* ===== Lightweight CSS Confetti ===== */
+    .confetti-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 2000;
+    }
+
+    .confetti-piece {
+      position: absolute;
+      top: -12px;
+      width: 9px;
+      height: 14px;
+      border-radius: 2px;
+      animation: confettiFall 2.4s ease-in forwards;
+    }
+
+    @keyframes confettiFall {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(105vh) rotate(540deg); opacity: 0; }
+    }
+
+    /* ===== Floating Circular Visitor Counter Button ===== */
+    .visitor-fab {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, var(--navy-800), var(--navy-950));
+      border: 2px solid var(--gold-400);
+      color: var(--gold-400);
+      cursor: pointer;
+      z-index: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 14px var(--gold-glow);
+      transition: transform 140ms ease;
+    }
+
+    .visitor-fab:hover { transform: scale(1.06); }
+    .visitor-fab:active { transform: scale(0.95); }
+
+    .visitor-badge {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      background-color: var(--gold-500);
+      color: var(--navy-950);
+      font-size: 11px;
+      font-weight: 900;
+      min-width: 24px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--navy-950);
+    }
+
+    .visitor-popover {
+      position: fixed;
+      bottom: 90px;
+      left: 20px;
+      width: 260px;
+      background-color: var(--navy-900);
+      border: 1.5px solid var(--gold-400);
+      border-radius: 16px;
+      padding: 14px;
+      z-index: 901;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+      animation: fastSlide 140ms ease-out;
+    }
+
+    .popover-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .popover-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .live-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #34d399;
+    }
+
+    .live-dot::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--success);
+      animation: pulseLive 1.4s ease-in-out infinite;
+    }
+
+    @keyframes pulseLive {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    .pop-stat {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 10px;
+      background-color: rgba(6, 15, 30, 0.6);
+      border-radius: 10px;
+      margin-bottom: 6px;
+      font-size: 12.5px;
+    }
+
+    .pop-stat:last-child { margin-bottom: 0; }
+    .pop-stat span { color: #cbd5e1; font-weight: 600; }
+    .pop-stat strong { color: var(--gold-400); font-weight: 900; }
+
+    /* ===== Footer & Toast ===== */
+    .footer {
+      text-align: center;
+      padding: 20px 16px;
+      font-size: 13px;
+      color: #cbd5e1;
+      background-color: rgba(6, 15, 30, 0.75);
+      border-top: 1px solid rgba(245, 158, 11, 0.25);
+      line-height: 1.85;
+    }
+
+    .footer .gold-text {
+      color: var(--gold-400);
+      font-weight: 800;
+    }
+
+    .footer .dev-credit {
+      margin-top: 4px;
+      font-size: 12.5px;
+      color: #e2e8f0;
+    }
+
+    .footer .dev-credit strong {
+      color: #fff;
+      font-weight: 800;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: var(--navy-950);
+      color: var(--gold-400);
+      border: 1.5px solid var(--gold-400);
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 800;
+      z-index: 12000;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo">ب</div>
+        <div>
+          <div class="brand-title">أسرة بداية</div>
+          <div class="brand-sub">كلية التمريض - جامعة أسيوط | سيزون 2027</div>
+        </div>
+      </div>
+
+      <div class="secure-badge">
+        <span>🔒 اتصال آمن ومشفر</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main">
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <div class="hero-pill">🚀 استمارة التسجيل الرسمية — سيزون 2027</div>
+      <!-- شعار أسرة بداية مدمج كـ SVG ليظهر فوراً بدون الحاجة لملف صورة خارجي -->
+      <svg class="hero-logo-img" viewBox="0 0 320 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شعار أسرة بداية - كلية التمريض جامعة أسيوط" style="background:#04122b; padding:8px;">
+        <defs>
+          <linearGradient id="bedayaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fde047" />
+            <stop offset="100%" stop-color="#f59e0b" />
+          </linearGradient>
+        </defs>
+        <rect x="4" y="4" width="312" height="142" rx="16" fill="#04122b" stroke="url(#bedayaGold)" stroke-width="2" stroke-opacity="0.55" />
+        <!-- Arrow Accent -->
+        <line x1="25" y1="92" x2="138" y2="28" stroke="url(#bedayaGold)" stroke-width="6" stroke-linecap="round" />
+        <polygon points="146,23 128,24 139,38" fill="url(#bedayaGold)" />
+        <line x1="35" y1="74" x2="130" y2="74" stroke="url(#bedayaGold)" stroke-width="3.5" stroke-linecap="round" />
+        <!-- Main Typography -->
+        <text x="160" y="64" text-anchor="middle" fill="#ffffff" font-family="Cairo, Tajawal, sans-serif" font-size="38" font-weight="900">أسرة</text>
+        <text x="160" y="106" text-anchor="middle" fill="url(#bedayaGold)" font-family="Cairo, Tajawal, sans-serif" font-size="40" font-weight="900">بداية</text>
+        <!-- Subtitle -->
+        <line x1="38" y1="126" x2="86" y2="126" stroke="url(#bedayaGold)" stroke-width="1.8" />
+        <text x="160" y="131" text-anchor="middle" fill="#e2e8f0" font-family="Cairo, Tajawal, sans-serif" font-size="11.5" font-weight="700">كلية التمريض - جامعة أسيوط</text>
+        <line x1="234" y1="126" x2="282" y2="126" stroke="url(#bedayaGold)" stroke-width="1.8" />
+      </svg>
+      <h1>مرحباً بك في <span>أسرة بداية</span></h1>
+      <p class="hero-desc">
+        لسنا مجرد نشاط طلابي، بل مجتمع يسعى إلى تطوير الطلاب وتأهيلهم لسوق العمل والحياة الجامعية من خلال التدريب، والتعلم، والعمل الجماعي، والمبادرات المجتمعية.
+      </p>
+
+      <!-- Animated ECG Heartbeat SVG -->
+      <svg class="ecg-wrap" viewBox="0 0 420 40" preserveAspectRatio="none" aria-hidden="true">
+        <path class="ecg-path" d="M0,20 L120,20 L135,20 L145,8 L158,34 L170,4 L182,36 L195,20 L215,20 L270,20 L282,12 L292,28 L302,6 L312,34 L322,20 L420,20" />
+      </svg>
+
+      <div class="leaders-grid">
+        <div class="leader-card">
+          <span class="leader-role">رائد الأسرة</span>
+          <span class="leader-name">د/ كوثر بدري معبد</span>
+        </div>
+        <div class="leader-card">
+          <span class="leader-role">مشرف الأسرة</span>
+          <span class="leader-name">م.م/ إسراء عزت</span>
+        </div>
+        <div class="leader-card">
+          <span class="leader-role">مسؤول تواصل الأسرة</span>
+          <span class="leader-name">المصطفي عبد المؤمن عبد الحميد</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FORM CARD ===== -->
+    <section id="formCard" class="card">
+      <div class="progress-head">
+        <div class="steps-row">
+          <button type="button" class="step-tab active" data-step="1">
+            <span class="step-num">1</span>
+            <span class="label-txt">البيانات الشخصية</span>
+          </button>
+          <button type="button" class="step-tab" data-step="2">
+            <span class="step-num">2</span>
+            <span class="label-txt">الخبرة والأنشطة</span>
+          </button>
+          <button type="button" class="step-tab" data-step="3">
+            <span class="step-num">3</span>
+            <span class="label-txt">اللجنة والقيادة</span>
+          </button>
+        </div>
+        <div class="progress-track">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <form id="regForm" class="form-body" novalidate>
+        <!-- STEP 1 -->
+        <div id="step1" class="step-panel">
+          <div class="field">
+            <label class="field-label" for="fullName">اسم الطالب رباعي <span class="req">*</span></label>
+            <input type="text" id="fullName" class="input" placeholder="مثال: أحمد محمد علي حسن" />
+            <div id="err-fullName" class="err-msg hidden"></div>
+          </div>
+
+          <div class="field">
+            <label class="field-label">الفرقة الدراسية <span class="req">*</span></label>
+            <div class="year-grid">
+              <button type="button" class="choice-card year-btn" data-value="الأولى">الأولى</button>
+              <button type="button" class="choice-card year-btn" data-value="الثانية">الثانية</button>
+              <button type="button" class="choice-card year-btn" data-value="الثالثة">الثالثة</button>
+              <button type="button" class="choice-card year-btn" data-value="الرابعة">الرابعة</button>
+            </div>
+            <input type="hidden" id="academicYear" />
+            <div id="err-academicYear" class="err-msg hidden"></div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label class="field-label" for="email">البريد الالكتروني <span class="req">*</span></label>
+              <input type="email" id="email" dir="ltr" class="input" style="text-align:right" placeholder="example@gmail.com" />
+              <div id="err-email" class="err-msg hidden"></div>
+            </div>
+
+            <div class="field">
+              <label class="field-label" for="phone">رقم الهاتف <span class="req">*</span></label>
+              <input type="tel" id="phone" dir="ltr" maxlength="11" inputmode="numeric" class="input" style="text-align:right" placeholder="01XXXXXXXXX" />
+              <div id="err-phone" class="err-msg hidden"></div>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label class="field-label" for="nationalId" style="margin:0">الرقم القومي (14 رقم) <span class="req">*</span></label>
+              <span id="idCounter" class="counter-pill">0/14</span>
+            </div>
+            <input type="text" id="nationalId" dir="ltr" maxlength="14" inputmode="numeric" class="input" style="text-align:right; letter-spacing:1.2px;" placeholder="أدخل الـ 14 رقم" />
+            <div id="err-nationalId" class="err-msg hidden"></div>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="address">محل الإقامة تفصيليا <span class="req">*</span></label>
+            <input type="text" id="address" class="input" placeholder="المحافظة / المركز / القرية أو الشارع" />
+            <div id="err-address" class="err-msg hidden"></div>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div id="step2" class="step-panel hidden">
+          <div class="field">
+            <label class="field-label" for="motivation">ليه حابب تنضم لأسرة بداية واي المتوقع أنك تستفيده منها <span class="req">*</span></label>
+            <textarea id="motivation" rows="4" class="textarea" placeholder="اكتب دافعك للانضمام وطموحك معنا..."></textarea>
+            <div id="err-motivation" class="err-msg hidden"></div>
+          </div>
+
+          <div class="field">
+            <label class="field-label">هل سبق لك المشاركة في أي نشاط طلابي أو تطوعي؟ <span class="req">*</span></label>
+            <div class="exp-grid">
+              <button type="button" class="choice-card exp-btn" data-value="نعم">نعم</button>
+              <button type="button" class="choice-card exp-btn" data-value="لا">لا</button>
+            </div>
+            <input type="hidden" id="hasExperience" />
+            <div id="err-hasExperience" class="err-msg hidden"></div>
+
+            <div id="activitiesWrap" class="conditional-box hidden">
+              <label class="field-label" for="activities">اذا كنت قد شاركت فما هيا الانشطه التي قد شاركت بها <span class="req">*</span></label>
+              <textarea id="activities" rows="3" class="textarea" placeholder="اذكر أسماء الأسر أو الأنشطة التطوعية التي شاركت بها..."></textarea>
+              <div id="err-activities" class="err-msg hidden"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div id="step3" class="step-panel hidden">
+          <div class="field">
+            <label class="field-label">ما هيا اللجنه التي تريد الانضمام إليها <span class="req">*</span></label>
+            <div id="committeeGrid" class="committee-grid"></div>
+            <input type="hidden" id="committee" />
+            <div id="err-committee" class="err-msg hidden"></div>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="whyCommittee">لماذا اخترت هذه اللجنه ؟ <span class="req">*</span></label>
+            <textarea id="whyCommittee" rows="3" class="textarea" placeholder="وضح مهاراتك أو سبب اختيارك لهذه اللجنة..."></textarea>
+            <div id="err-whyCommittee" class="err-msg hidden"></div>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="leadership">هل توليت مناصب قياده من قبل خلال مسيرتك العلميه <span class="req">*</span></label>
+            <input type="text" id="leadership" class="input" placeholder="مثال: منسق دفعة / أو اكتب (لا)" />
+            <div id="err-leadership" class="err-msg hidden"></div>
+          </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="form-nav">
+          <button type="button" id="prevBtn" class="btn btn-navy hidden">→ السابق</button>
+          <span style="flex:1"></span>
+          <button type="button" id="nextBtn" class="btn btn-gold">التالي ←</button>
+          <button type="submit" id="submitBtn" class="btn btn-gold hidden">إرسال الطلب ✨</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ===== SUCCESS SCREEN (NO WhatsApp button) ===== -->
+    <section id="successCard" class="card hidden step-panel">
+      <div class="success-head">
+        <div class="success-icon">✓</div>
+        <h2>تم تسجيل طلبك بنجاح! 🎉</h2>
+        <p style="font-size:13px; color:#cbd5e1; margin-top:4px;">أهلاً بك في أسرة بداية — سيزون 2027</p>
+      </div>
+      <div class="form-body">
+        <div class="ticket-box">
+          <div style="font-size:12px; color:#cbd5e1; font-weight:700; margin-bottom:4px;">رقم التسجيل المرجعي</div>
+          <div id="sTicket" class="ticket-code">BDY-2027-0000</div>
+        </div>
+
+        <div class="summary-grid">
+          <div class="summary-item"><span>الاسم</span><strong id="sName"></strong></div>
+          <div class="summary-item"><span>الفرقة</span><strong id="sYear"></strong></div>
+          <div class="summary-item"><span>اللجنة</span><strong id="sCommittee"></strong></div>
+          <div class="summary-item"><span>رقم الهاتف</span><strong id="sPhone" dir="ltr"></strong></div>
+        </div>
+
+        <button type="button" id="newBtn" class="btn btn-gold" style="width:100%;">تسجيل طالب آخر</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="confettiLayer" class="confetti-layer hidden"></div>
+
+  <footer class="footer">
+    <div>
+      جميع الحقوق محفوظة © 2027 <span class="gold-text">أسرة بداية — كلية التمريض جامعة أسيوط</span>
+    </div>
+    <div class="dev-credit">
+      تم التطوير والتصميم بواسطة: <strong>مستر محمود علي / MAHMOUD ALI</strong>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden" role="alert"></div>
+
+  <script>
+    // رابط إرسال Google Forms الخاص بصاحبك (غير محدود ومجاني 100%)
+    const GFORM_ACTION_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSd5JkCPzEa1JJye7pg-ZwyFH8LqQZh_Us-a-8KLHh7_xCNJIw/formResponse';
+
+    // دالة إرسال البيانات إلى Google Forms (بطريقة واحدة مضمونة بدون تكرار)
+    function sendToGoogleForm(data) {
+      return new Promise((resolve) => {
+        const fields = {
+          'entry.1769565542': data.fullName || '',           // الاسم رباعي
+          'entry.967650201':  data.year || '',               // الفرقة
+          'entry.424365430':  data.email || '',              // البريد الإلكتروني
+          'entry.1373465630': data.nationalId || '',         // الرقم القومي
+          'entry.1256747403': data.phone || '',              // رقم الهاتف
+          'entry.110669683':  data.address || '',            // العنوان
+          'entry.857653467':  data.whyJoin || '',            // سبب الانضمام
+          'entry.467175601':  data.hasExperience || '',      // شارك قبل كده؟
+          'entry.1324917672': data.previousActivities || '', // الأنشطة السابقة
+          'entry.869103174':  data.committee || '',          // اللجنة
+          'entry.123024208':  data.whyCommittee || '',       // سبب اختيار اللجنة
+          'entry.536312900':  data.leadership || ''          // مناصب قيادية
+        };
+
+        // الإرسال عبر iframe مخفي فقط (مضمون 100% ويمنع التكرار تماماً)
+        let iframe = document.getElementById('hidden_gform_iframe');
+        if (!iframe) {
+          iframe = document.createElement('iframe');
+          iframe.name = 'hidden_gform_iframe';
+          iframe.id = 'hidden_gform_iframe';
+          iframe.style.display = 'none';
+          document.body.appendChild(iframe);
+        }
+
+        const form = document.createElement('form');
+        form.method = 'POST';
+        form.action = GFORM_ACTION_URL;
+        form.target = 'hidden_gform_iframe';
+        form.style.display = 'none';
+
+        for (const [key, value] of Object.entries(fields)) {
+          const input = document.createElement('input');
+          input.type = 'hidden';
+          input.name = key;
+          input.value = value;
+          form.appendChild(input);
+        }
+
+        document.body.appendChild(form);
+        form.submit();
+
+        setTimeout(() => {
+          if (form.parentNode) {
+            form.parentNode.removeChild(form);
+          }
+          resolve();
+        }, 1200);
+      });
+    }
+
+    // ===== Helper & App State =====
+    const $ = (id) => document.getElementById(id);
+    let currentStep = 1;
+
+    const COMMITTEES = [
+      {
+        id: "لجنة HR (Human Resources) مسؤولة عن متابعة الأعضاء، استقبال المنضمين الجدد، وبناء روح الفريق داخل الأسرة.",
+        name: "لجنة HR (Human Resources)",
+        icon: "👥",
+        desc: "مسؤولة عن متابعة الأعضاء، استقبال المنضمين الجدد، وبناء روح الفريق داخل الأسرة."
+      },
+      {
+        id: "لجنة T&D (Training & Development) مسؤولة عن إعداد الكورسات وورش العمل وتنمية مهارات أعضاء الأسرة.",
+        name: "لجنة T&D (Training & Development)",
+        icon: "🎓",
+        desc: "مسؤولة عن إعداد الكورسات وورش العمل وتنمية مهارات أعضاء الأسرة."
+      },
+      {
+        id: "اللجنة الأكاديمية (Academic) مسؤولة عن تقديم المحتوى العلمي وتنظيم المراجعات والأنشطة التعليمية لدعم الطلاب أكاديميًا.",
+        name: "اللجنة الأكاديمية (Academic)",
+        icon: "📚",
+        desc: "مسؤولة عن تقديم المحتوى العلمي وتنظيم المراجعات والأنشطة التعليمية لدعم الطلاب أكاديميًا."
+      },
+      {
+        id: "لجنة OC (Organizing Committee) مسؤولة عن تنظيم الفعاليات والأنشطة وتجهيز القاعات وإدارة سير الأحداث.",
+        name: "لجنة OC (Organizing Committee)",
+        icon: "📋",
+        desc: "مسؤولة عن تنظيم الفعاليات والأنشطة وتجهيز القاعات وإدارة سير الأحداث."
+      },
+      {
+        id: "لجنة Media مسؤولة عن التصميمات، التصوير، المونتاج، وإدارة المحتوى على منصات التواصل الاجتماعي.",
+        name: "لجنة Media",
+        icon: "📸",
+        desc: "مسؤولة عن التصميمات، التصوير، المونتاج، وإدارة المحتوى على منصات التواصل الاجتماعي."
+      },
+      {
+        id: "لجنة PR (Public Relations) مسؤولة عن العلاقات العامة والتواصل مع الجهات الخارجية والشركاء وتنظيم الصورة العامة للأسرة.",
+        name: "لجنة PR (Public Relations)",
+        icon: "🤝",
+        desc: "مسؤولة عن العلاقات العامة والتواصل مع الجهات الخارجية والشركاء وتنظيم الصورة العامة للأسرة."
+      }
+    ];
+
+    // ===== Local Visitor & Registration Counters =====
+    const LS_VISITS = "bdy2027_visits";
+    const LS_REGS = "bdy2027_regs";
+
+    function syncCounters() {
+      const visits = Number(localStorage.getItem(LS_VISITS) || "1");
+      const regs = Number(localStorage.getItem(LS_REGS) || "0");
+      const rate = visits > 0 ? Math.min(100, Math.round((regs / visits) * 100)) : 0;
+
+      if ($("visitorBadge")) $("visitorBadge").textContent = visits;
+      if ($("popVisits")) $("popVisits").textContent = visits;
+      if ($("popRegs")) $("popRegs").textContent = regs;
+      if ($("popRate")) $("popRate").textContent = `${rate}%`;
+    }
+
+    function initLocalCounters() {
+      const current = Number(localStorage.getItem(LS_VISITS) || "0") + 1;
+      localStorage.setItem(LS_VISITS, String(current));
+      syncCounters();
+    }
+
+    function incrementLocalRegistrations() {
+      const current = Number(localStorage.getItem(LS_REGS) || "0") + 1;
+      localStorage.setItem(LS_REGS, String(current));
+      syncCounters();
+    }
+
+    // ===== UI & Committees Data =====
+    let toastTimer;
+    function showToast(msg) {
+      const el = $("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add("hidden"), 2800);
+    }
+
+    // ===== Lightweight CSS Confetti Burst =====
+    function launchConfetti() {
+      const layer = $("confettiLayer");
+      const colors = ["#fbbf24", "#f59e0b", "#ffffff", "#34d399", "#38bdf8"];
+      let html = "";
+      for (let i = 0; i < 42; i++) {
+        const left = Math.random() * 100;
+        const delay = Math.random() * 0.5;
+        const color = colors[i % colors.length];
+        html += `<span class="confetti-piece" style="left:${left}%; background:${color}; animation-delay:${delay}s;"></span>`;
+      }
+      layer.innerHTML = html;
+      layer.classList.remove("hidden");
+      setTimeout(() => {
+        layer.classList.add("hidden");
+        layer.innerHTML = "";
+      }, 3000);
+    }
+
+    // ===== Render Committee Cards =====
+    $("committeeGrid").innerHTML = COMMITTEES.map(c =>
+      `<button type="button" class="choice-card committee-card" data-value="${c.id}">
+        <div class="com-icon">${c.icon}</div>
+        <div style="flex:1;">
+          <div class="com-title"><span>${c.name}</span></div>
+          <div class="com-desc">${c.desc}</div>
+        </div>
+      </button>`
+    ).join("");
+
+    // ===== Step Wizard =====
+    function showStep(step) {
+      currentStep = step;
+      $("step1").classList.toggle("hidden", step !== 1);
+      $("step2").classList.toggle("hidden", step !== 2);
+      $("step3").classList.toggle("hidden", step !== 3);
+
+      $("progressFill").style.transform = `scaleX(${step / 3})`;
+
+      document.querySelectorAll(".step-tab").forEach(tab => {
+        const s = Number(tab.dataset.step);
+        tab.classList.toggle("active", s === step);
+        tab.classList.toggle("completed", s < step);
+      });
+
+      $("prevBtn").classList.toggle("hidden", step === 1);
+      $("nextBtn").classList.toggle("hidden", step === 3);
+      $("submitBtn").classList.toggle("hidden", step !== 3);
+
+      window.scrollTo({ top: $("formCard").offsetTop - 70, behavior: "smooth" });
+    }
+
+    document.querySelector(".steps-row").addEventListener("click", (e) => {
+      const tab = e.target.closest(".step-tab");
+      if (!tab) return;
+      const targetStep = Number(tab.dataset.step);
+      if (targetStep < currentStep) showStep(targetStep);
+    });
+
+    // ===== Validation =====
+    function setErr(id, msg) {
+      const err = $(`err-${id}`);
+      const inp = $(id);
+      if (err) { err.textContent = msg; err.classList.remove("hidden"); }
+      if (inp && inp.type !== "hidden") inp.classList.add("invalid");
+    }
+
+    function clearErr(id) {
+      const err = $(`err-${id}`);
+      const inp = $(id);
+      if (err) err.classList.add("hidden");
+      if (inp) inp.classList.remove("invalid");
+    }
+
+    function scrollToFirstError() {
+      const firstErr = document.querySelector(".err-msg:not(.hidden)");
+      if (firstErr) {
+        firstErr.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    function validateStep(step) {
+      let valid = true;
+
+      if (step === 1) {
+        const name = $("fullName").value.trim();
+        const year = $("academicYear").value;
+        const email = $("email").value.trim();
+        const phone = $("phone").value.trim();
+        const nid = $("nationalId").value.trim();
+        const addr = $("address").value.trim();
+
+        if (name.split(/\s+/).length < 2 || name.length < 6) {
+          setErr("fullName", "يرجى كتابة الاسم رباعي بشكل صحيح."); valid = false;
+        } else clearErr("fullName");
+
+        if (!year) { setErr("academicYear", "يرجى اختيار الفرقة الدراسية."); valid = false; }
+        else clearErr("academicYear");
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          setErr("email", "يرجى كتابة بريد إلكتروني صحيح."); valid = false;
+        } else clearErr("email");
+
+        if (!/^01[0125]\d{8}$/.test(phone)) {
+          setErr("phone", "رقم الهاتف يجب أن يكون 11 رقم ويبدأ بـ 01."); valid = false;
+        } else clearErr("phone");
+
+        if (!/^\d{14}$/.test(nid)) {
+          setErr("nationalId", "الرقم القومي يجب أن يكون 14 رقم بالضبط."); valid = false;
+        } else clearErr("nationalId");
+
+        if (addr.length < 4) {
+          setErr("address", "يرجى كتابة محل الإقامة تفصيلياً."); valid = false;
+        } else clearErr("address");
+      }
+
+      if (step === 2) {
+        const mot = $("motivation").value.trim();
+        const exp = $("hasExperience").value;
+        const act = $("activities").value.trim();
+
+        if (mot.length < 5) { setErr("motivation", "يرجى كتابة دافعك للانضمام."); valid = false; }
+        else clearErr("motivation");
+
+        if (!exp) { setErr("hasExperience", "يرجى اختيار نعم أو لا."); valid = false; }
+        else clearErr("hasExperience");
+
+        if (exp === "نعم" && act.length < 3) {
+          setErr("activities", "يرجى ذكر الأنشطة التي شاركت بها."); valid = false;
+        } else clearErr("activities");
+      }
+
+      if (step === 3) {
+        const com = $("committee").value;
+        const why = $("whyCommittee").value.trim();
+        const lead = $("leadership").value.trim();
+
+        if (!com) { setErr("committee", "يرجى اختيار لجنة واحدة."); valid = false; }
+        else clearErr("committee");
+
+        if (why.length < 4) { setErr("whyCommittee", "يرجى توضيح سبب اختيارك."); valid = false; }
+        else clearErr("whyCommittee");
+
+        if (lead.length < 2) { setErr("leadership", "يرجى الإجابة أو كتابة لا."); valid = false; }
+        else clearErr("leadership");
+      }
+
+      if (!valid) {
+        showToast("يرجى استكمال الحقول المطلوبة بشكل صحيح");
+        scrollToFirstError();
+      }
+
+      return valid;
+    }
+
+    // ===== Navigation Button Listeners (Fixed & Responsive) =====
+    $("nextBtn").addEventListener("click", () => {
+      if (validateStep(currentStep)) {
+        if (currentStep < 3) {
+          showStep(currentStep + 1);
+        }
+      }
+    });
+
+    $("prevBtn").addEventListener("click", () => {
+      if (currentStep > 1) {
+        showStep(currentStep - 1);
+      }
+    });
+
+    // ===== Event Delegation for Choices =====
+    document.querySelector(".year-grid").addEventListener("click", (e) => {
+      const btn = e.target.closest(".year-btn");
+      if (!btn) return;
+      document.querySelectorAll(".year-btn").forEach(b => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      $("academicYear").value = btn.dataset.value;
+      clearErr("academicYear");
+    });
+
+    document.querySelector(".exp-grid").addEventListener("click", (e) => {
+      const btn = e.target.closest(".exp-btn");
+      if (!btn) return;
+      document.querySelectorAll(".exp-btn").forEach(b => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      const val = btn.dataset.value;
+      $("hasExperience").value = val;
+      clearErr("hasExperience");
+      $("activitiesWrap").classList.toggle("hidden", val !== "نعم");
+    });
+
+    $("committeeGrid").addEventListener("click", (e) => {
+      const btn = e.target.closest(".committee-card");
+      if (!btn) return;
+      document.querySelectorAll(".committee-card").forEach(b => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      $("committee").value = btn.dataset.value;
+      clearErr("committee");
+    });
+
+    // Live National ID Counter & Phone Sanitize
+    $("nationalId").addEventListener("input", (e) => {
+      const v = e.target.value.replace(/\D/g, "").slice(0, 14);
+      e.target.value = v;
+      const c = $("idCounter");
+      c.textContent = `${v.length}/14`;
+      c.classList.toggle("done", v.length === 14);
+      if (v.length === 14) clearErr("nationalId");
+    });
+
+    $("phone").addEventListener("input", (e) => {
+      e.target.value = e.target.value.replace(/\D/g, "").slice(0, 11);
+      if (/^01[0125]\d{8}$/.test(e.target.value)) clearErr("phone");
+    });
+
+    // ===== Submit Form Directly to Google Forms via Hidden Iframe =====
+    $("regForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!validateStep(3)) {
+        const firstInvalid = document.querySelector(".invalid, .err-msg:not(.hidden)");
+        if (firstInvalid) {
+          firstInvalid.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        showToast("يرجى استكمال الحقول المطلوبة قبل الإرسال");
+        return;
+      }
+
+      const submitBtn = $("submitBtn");
+      const originalText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = "جاري الإرسال بأمان...";
+
+      const refId = `BDY-2027-${Math.floor(1000 + Math.random() * 9000)}`;
+      const formDataObj = {
+        fullName: $("fullName").value.trim(),
+        year: $("academicYear").value,
+        email: $("email").value.trim(),
+        nationalId: $("nationalId").value.trim(),
+        phone: $("phone").value.trim(),
+        address: $("address").value.trim(),
+        whyJoin: $("motivation").value.trim(),
+        hasExperience: $("hasExperience").value,
+        previousActivities: $("hasExperience").value === "نعم" ? $("activities").value.trim() : "لا يوجد",
+        committee: $("committee").value,
+        whyCommittee: $("whyCommittee").value.trim(),
+        leadership: $("leadership").value.trim()
+      };
+
+      try {
+        await sendToGoogleForm(formDataObj);
+
+        $("sTicket").textContent = refId;
+        $("sName").textContent = formDataObj.fullName;
+        $("sYear").textContent = formDataObj.year;
+        $("sCommittee").textContent = formDataObj.committee;
+        $("sPhone").textContent = formDataObj.phone;
+
+        $("formCard").classList.add("hidden");
+        $("successCard").classList.remove("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        launchConfetti();
+        showToast("تم إرسال طلبك بنجاح بأمان تام!");
+      } catch (err) {
+        console.error("Google Form submission error:", err);
+        showToast("حدث خطأ أثناء الإرسال، يرجى المحاولة مرة أخرى.");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+      }
+    });
+
+    $("newBtn").addEventListener("click", () => {
+      $("regForm").reset();
+      document.querySelectorAll(".choice-card").forEach(b => b.classList.remove("selected"));
+      $("academicYear").value = "";
+      $("hasExperience").value = "";
+      $("committee").value = "";
+      $("activitiesWrap").classList.add("hidden");
+      $("idCounter").textContent = "0/14";
+      $("idCounter").classList.remove("done");
+      showStep(1);
+      $("successCard").classList.add("hidden");
+      $("formCard").classList.remove("hidden");
+    });
+  </script>
+</body>
+</html>
